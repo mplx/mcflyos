@@ -1,0 +1,18 @@
+# Build artifacts
+/kernel.elf
+/mcfly.iso
+/boot/*.o
+/iso/boot/kernel.elf
+
+# Generated from targets/i386-mcfly.json.in by `make`
+/targets/i386-mcfly.json
+
+# QEMU debug logs (from `make run-debug`)
+/mcfly.serial.log
+/mcfly.qemu.log
+
+# Stray copy of the plan file; canonical version lives in ~/.claude/plans/
+/cozy-napping-eich.md
+
+# Per-user / per-host Claude Code state
+/.claude/

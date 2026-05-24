@@ -1,0 +1,4 @@
+Welcome to McFly OS.
+
+If you see this text, the in-memory filesystem is working. Try `ls` to
+see the rest of the files, or `cat readme.txt` for the manual.
